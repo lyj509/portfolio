@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo">DCU<span>Portfolio</span></a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="chip">Frontend Developer</p>
+          <h1>모던한 경험을 만드는<br />개인 포트폴리오</h1>
+          <p>
+            깔끔한 UI와 사용자 중심의 인터랙션을 통해,
+            보기 좋고 사용하기 좋은 웹을 만듭니다.
+          </p>
+          <a href="#projects" class="btn">프로젝트 보기</a>
+        </div>
+        <div class="hero-visual" role="img" aria-label="포트폴리오 히어로 이미지"></div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Brand Landing Page</h3>
+            <p>브랜드 스토리를 강조하는 반응형 랜딩 페이지 디자인 및 구현.</p>
+            <a href="#" aria-label="Brand Landing Page 상세 보기">View Project</a>
+          </article>
+          <article class="project-card">
+            <h3>Task Manager Web App</h3>
+            <p>일정 관리 중심의 웹 앱으로 필터링과 상태 관리 UI를 구성.</p>
+            <a href="#" aria-label="Task Manager Web App 상세 보기">View Project</a>
+          </article>
+          <article class="project-card">
+            <h3>Dashboard UI</h3>
+            <p>데이터를 직관적으로 보여주는 대시보드 컴포넌트 설계.</p>
+            <a href="#" aria-label="Dashboard UI 상세 보기">View Project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-wrap">
+        <h2>Contact</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            이름
+            <input type="text" id="name" name="name" placeholder="홍길동" required />
+          </label>
+          <label>
+            이메일
+            <input type="email" id="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            메시지
+            <textarea id="message" name="message" rows="5" placeholder="문의 내용을 입력해 주세요." required></textarea>
+          </label>
+          <button type="submit" class="btn">보내기</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>g
